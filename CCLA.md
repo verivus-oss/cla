@@ -1,9 +1,5 @@
 # Verivus Corporate Contributor License Agreement
 
-> **NOTE:** This text is adapted from the Apache Software Foundation Corporate
-> CLA v2.0. It is provided as a starting point and is not legal advice. Have
-> your legal counsel review it before relying on it.
-
 Thank you for your interest in the open-source projects published by
 Verivus Pty Ltd (the "Project Owner"). In order to clarify the intellectual
 property license granted with Contributions from any person or entity, the
